@@ -1,5 +1,4 @@
-(env) $ pip freeze
-(env) $ pip freeze
-(env) $ pip freeze
-(env) $ pip freeze > requirements.txt
-(env) $ pip install -r requirements.txt
+Django==5.0.6
+Faker==24.4.0
+asgiref==3.8.1
+sqlparse==0.4.4
